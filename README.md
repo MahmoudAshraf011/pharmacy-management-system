@@ -8,6 +8,24 @@ It covers the full daily cycle of a pharmacy: selling at the counter, buying fro
 
 ---
 
+## My role
+
+I worked on this application at **Codena Digital Solutions**, where I built the following modules on the company's live ERP codebase, in C# and Windows Forms with EF Core and SQL Server.
+
+- **Sales**: counter sales invoicing with multi-unit pricing and unit conversion, batch-aware selling, held invoices, and sales returns.
+- **Purchasing**: purchase invoices and purchase returns, supplier ledger entries, supplier balances and supplier price history.
+- **Customers**: customer records with opening balances, customer ledger, and account statements.
+- **Suppliers**: supplier records with opening balances, supplier ledger, and account statements.
+- **Reports**: the reporting screens over sales, purchases, stock and customer/supplier balances.
+
+Other areas of the system, such as batch and expiry-date inventory, stocktaking, employee permissions and the online-pharmacy integrations, were outside my modules.
+
+## Screenshots
+
+> Screenshots of the sales, purchasing and reports screens are coming soon.
+
+<!-- TODO: replace the line above with real screenshots of the application. -->
+
 ## Features
 
 ### Sales & point of sale
