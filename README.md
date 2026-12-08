@@ -20,12 +20,6 @@ I worked on this application at **Codena Digital Solutions**, where I built the 
 
 Other areas of the system, such as batch and expiry-date inventory, stocktaking, employee permissions and the online-pharmacy integrations, were outside my modules.
 
-## Screenshots
-
-> Screenshots of the sales, purchasing and reports screens are coming soon.
-
-<!-- TODO: replace the line above with real screenshots of the application. -->
-
 ## Features
 
 ### Sales & point of sale
