@@ -35,7 +35,7 @@ Other areas of the system, such as batch and expiry-date inventory, stocktaking,
 
 ## Screenshots
 
-Supplier, customer and invoice screens running against the test database:
+Customer, invoice and report screens running against the test database:
 
 ![Customers list](screenshot-customers.jpg)
 
